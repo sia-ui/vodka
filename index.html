@@ -1,0 +1,61 @@
+<!DOCTYPE html><html>
+<head>
+  <title>Wanna Drink? 😂</title>
+  <style>
+    body {
+      background: pink;
+      font-family: Arial, sans-serif;
+      text-align: center;
+      overflow: hidden;
+    }h1 {
+  margin-top: 80px;
+  font-size: 40px;
+}
+
+.btn {
+  padding: 15px 35px;
+  font-size: 24px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  margin: 20px;
+}
+
+#yes {
+  background: #4CAF50;
+  color: white;
+}
+
+#no {
+  background: #ff4444;
+  color: white;
+  position: absolute;
+}
+
+/* Dancing man gif */
+#dancer {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  width: 180px;
+}
+
+  </style>
+</head><body>
+  <h1>Q) Wanna drink?</h1><button id="yes" class="btn">YES</button> <button id="no" class="btn" style="left: 50%; top: 50%">NO</button>
+
+  <img id="dancer" src="https://media.tenor.com/OjZ0w5D7hU0AAAAM/dancing-man.gif">  <script>
+    const noBtn = document.getElementById("no");
+
+    noBtn.addEventListener("mouseover", () => {
+      const x = Math.random() * (window.innerWidth - 150);
+      const y = Math.random() * (window.innerHeight - 150);
+      noBtn.style.left = x + "px";
+      noBtn.style.top = y + "px";
+    });
+
+    document.getElementById("yes").addEventListener("click", () => {
+      alert("CHEERS 🍻😂");
+    });
+  </script></body>
+</html>
